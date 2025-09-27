@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programming – algorithm</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Programming – algorithm</h1><p id="out"></p>
+<script>
+// Algoritma kecil: cari nilai maksimum di array.
+const arr = [3,9,2,5];                                              // Data.
+let max = arr[0];                                                   // Mulai dari elemen pertama.
+for (const n of arr){ if(n > max){ max = n; } }                      // Perbarui jika ada yang lebih besar.
+document.getElementById('out').textContent = 'max=' + max;          // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events – click</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Events – click</h1><button id="btn">Click</button><p id="out"></p>
+<script>
+// Menangani event klik tombol.
+document.getElementById('btn').addEventListener('click', function(){ // Saat diklik...
+  document.getElementById('out').textContent = 'Clicked!';           // Tampilkan pesan.
+});                                                                  // Tutup handler.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Types – truthy/falsy</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Data Types – truthy/falsy</h1><p id="out"></p>
+<script>
+// Nilai falsy: 0, '', null, undefined, NaN, false.
+const list = [0, '', null, undefined, NaN, false, 'hi'];            // Contoh nilai.
+const res = list.map(v => Boolean(v));                               // Ubah ke boolean.
+document.getElementById('out').textContent = res.join(',');          // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Errors – custom error</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Errors – custom error</h1><p id="out"></p>
+<script>
+// Membuat kelas error khusus.
+class DivideByZeroError extends Error { }                            // Turunan Error.
+function safeDivide(a, b) {                                          // Fungsi aman membagi.
+  if (b === 0) { throw new DivideByZeroError('Penyebut 0'); }        // Lempar error khusus.
+  return a / b;                                                      // Hasil.
+}
+try { document.getElementById('out').textContent = safeDivide(1,0); } // Coba nilai error.
+catch(e) { document.getElementById('out').textContent = e.name + ': ' + e.message; } // Tampilkan.
+
+</script>
+</body>
+</html>

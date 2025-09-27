@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UTF-8 – unicode</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>UTF-8 – unicode</h1><p id="out"></p>
+<script>
+// JavaScript string mendukung Unicode penuh (UTF-16 di internal) dan aman menampilkan UTF-8 di HTML.
+const s = 'Halo 👋 – ありがとう – Привет';                              // Teks multibahasa + emoji.
+document.getElementById('out').textContent = s;                      // Tampilkan.
+
+</script>
+</body>
+</html>

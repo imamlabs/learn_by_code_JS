@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where To – Function in &lt;head&gt;</title>
+<script>
+// Fungsi didefinisikan di bagian <head> dan dipanggil saat tombol diklik.
+function showTime() {                                                // Definisi fungsi global.
+  document.getElementById('demo').textContent = new Date().toString(); // Tulis waktu saat ini.
+}                                                                     // Tutup fungsi.
+</script>
+</head>
+<body>
+<h1>Function in &lt;head&gt;</h1>
+<p id="demo">Waktu belum ditampilkan.</p>
+<button onclick="showTime()">Tampilkan Waktu</button>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Objects – spread & assign</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Objects – spread & assign</h1><pre id="out"></pre>
+<script>
+// Menyalin/merge objek dengan spread (...) dan Object.assign.
+const a = { x:1 };                                                   // Objek a.
+const b = { y:2 };                                                   // Objek b.
+const c = { ...a, ...b };                                            // Gabungkan dengan spread.
+const d = Object.assign({}, a, b);                                   // Gabungkan dengan assign.
+document.getElementById('out').textContent = JSON.stringify({c,d});  // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UTF-8 – code points</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>UTF-8 – code points</h1><pre id="out"></pre>
+<script>
+// Mengakses kode titik Unicode dari karakter.
+const ch = '👋';                                                     // Emoji.
+const code = ch.codePointAt(0);                                      // Bilangan kode titik.
+document.getElementById('out').textContent = 'codePoint=' + code;    // Tampilkan.
+
+</script>
+</body>
+</html>

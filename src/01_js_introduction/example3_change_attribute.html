@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro – Change HTML Attribute (img src)</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<p><img id="bulb" src="data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"120\"><rect width=\"80\" height=\"120\" fill=\"#222\"/><circle cx=\"40\" cy=\"40\" r=\"20\" fill=\"#555\"/></svg>" alt="bulb"></p>
+<button id="on">Turn on</button>
+<button id="off">Turn off</button>
+<script>
+// Untuk demo offline, kita pakai gambar SVG inline via data URL agar tidak bergantung file eksternal.
+var onSVG = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="120"><rect width="80" height="120" fill="#222"/><circle cx="40" cy="40" r="20" fill="yellow"/></svg>';  // Gambar saat ON.
+var offSVG = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="80" height="120"><rect width="80" height="120" fill="#222"/><circle cx="40" cy="40" r="20" fill="#555"/></svg>';    // Gambar saat OFF.
+document.getElementById('on').addEventListener('click', function(){       // Saat tombol ON diklik...
+  document.getElementById('bulb').setAttribute('src', onSVG);             // Ubah atribut 'src' gambar menjadi versi ON.
+});                                                                        // Tutup handler.
+document.getElementById('off').addEventListener('click', function(){      // Saat tombol OFF diklik...
+  document.getElementById('bulb').setAttribute('src', offSVG);            // Kembalikan ke versi OFF.
+});                                                                        // Tutup handler.
+
+</script>
+</body>
+</html>

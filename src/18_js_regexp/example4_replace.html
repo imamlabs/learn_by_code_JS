@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegExp – replace</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>RegExp – replace()</h1><p id="out"></p>
+<script>
+// replace dengan RegExp untuk ganti semua huruf vokal menjadi '*'
+const text = 'Belajar';                                             // Kata contoh.
+const res = text.replace(/[aeiou]/gi, '*');                          // Ganti a,e,i,o,u.
+document.getElementById('out').textContent = res;                    // Tampilkan.
+
+</script>
+</body>
+</html>

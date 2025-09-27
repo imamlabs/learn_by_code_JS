@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Types – coercion</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Data Types – coercion</h1><p id="out"></p>
+<script>
+// Konversi otomatis pada operasi + untuk string.
+const x = 1 + '2';                                                   // '12' karena string menang.
+const y = 1 - '2';                                                   // -1 karena '-' memaksa ke number.
+document.getElementById('out').textContent = x + ' | ' + y;          // Tampilkan.
+
+</script>
+</body>
+</html>

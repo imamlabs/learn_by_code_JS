@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers – parse</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Numbers – parse</h1><p id="out"></p>
+<script>
+// Mengubah string ke angka: parseInt, parseFloat, Number().
+const s1 = '42';                                                     // String angka bulat.
+const s2 = '3.14';                                                   // String angka pecahan.
+const i = parseInt(s1, 10);                                          // Menjadi integer 42.
+const f = parseFloat(s2);                                            // Menjadi float 3.14.
+const n = Number('5');                                               // Konversi cepat ke number.
+document.getElementById('out').textContent = `${i}, ${f}, ${n}`;     // Tampilkan.
+
+</script>
+</body>
+</html>

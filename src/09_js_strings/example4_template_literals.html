@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – template literals</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – template literals</h1><p id="out"></p>
+<script>
+// Template literal memakai backtick agar mudah menyisipkan variabel.
+const name = 'Imam';                                                 // Nama.
+const msg = `Halo, ${name}!`;                                        // Sisipkan nama di dalam string.
+document.getElementById('out').textContent = msg;                    // Tampilkan.
+
+</script>
+</body>
+</html>

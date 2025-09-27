@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers – isNaN</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Numbers – isNaN</h1><p id="out"></p>
+<script>
+// isNaN vs Number.isNaN memiliki perilaku berbeda.
+const a = isNaN('x');                                                // true karena 'x' tidak bisa menjadi angka.
+const b = Number.isNaN('x');                                         // false karena ini mengecek tipe Number NaN saja.
+document.getElementById('out').textContent = a + ' | ' + b;          // Tampilkan.
+
+</script>
+</body>
+</html>

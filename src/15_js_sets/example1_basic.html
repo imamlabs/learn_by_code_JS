@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sets – basic</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Sets – basic</h1><p id="out"></p>
+<script>
+// Set menyimpan nilai unik.
+const s = new Set([1,1,2]);                                         // Duplikat 1 diabaikan.
+document.getElementById('out').textContent = Array.from(s).join(','); // Tampilkan.
+
+</script>
+</body>
+</html>

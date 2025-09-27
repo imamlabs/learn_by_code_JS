@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maps – basic</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Maps – basic</h1><p id="out"></p>
+<script>
+// Map menyimpan pasangan key:value.
+const m = new Map();                                                 // Buat Map kosong.
+m.set('name','Ana');                                                 // Set key string.
+m.set(1,'satu');                                                     // Key angka.
+document.getElementById('out').textContent = m.get('name') + ' | ' + m.get(1); // Tampilkan.
+
+</script>
+</body>
+</html>

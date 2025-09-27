@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Objects – literal</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Objects – literal</h1><p id="out"></p>
+<script>
+// Objek literal dengan properti dan method.
+const user = { name:'Ana', age:22, info:function(){ return this.name + ' (' + this.age + ')'; } };
+document.getElementById('out').textContent = user.info();            // Tampilkan.
+
+</script>
+</body>
+</html>

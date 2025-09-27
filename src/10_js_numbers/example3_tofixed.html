@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers – toFixed</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Numbers – toFixed</h1><p id="out"></p>
+<script>
+// toFixed memformat angka menjadi string dengan jumlah digit desimal tertentu.
+const x = 3.14159;                                                   // Angka pi pendek.
+const s = x.toFixed(2);                                              // '3.14' sebagai string.
+document.getElementById('out').textContent = s;                      // Tampilkan.
+
+</script>
+</body>
+</html>

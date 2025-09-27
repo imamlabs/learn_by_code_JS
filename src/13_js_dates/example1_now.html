@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dates – now & ISO</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Dates – now & ISO</h1><p id="out"></p>
+<script>
+// Membuat tanggal sekarang dan format ISO.
+const now = new Date();                                              // Waktu saat ini.
+const iso = now.toISOString();                                       // Format ISO 8601.
+document.getElementById('out').textContent = iso;                    // Tampilkan.
+
+</script>
+</body>
+</html>

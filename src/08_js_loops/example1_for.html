@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loops – for</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>for loop</h1>
+<p id="out"></p>
+<script>
+// Perulangan for klasik menggunakan penghitung i.
+let out = '';                                                        // Penampung string.
+for (let i = 0; i < 5; i = i + 1) {                                  // Ulang 0..4.
+  out += i + ' ';                                                    // Tambahkan ke string.
+}
+document.getElementById('out').textContent = out.trim();             // Tampilkan.
+
+</script>
+</body>
+</html>

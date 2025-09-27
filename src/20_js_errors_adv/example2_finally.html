@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Errors – finally</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Errors – finally</h1><p id="out"></p>
+<script>
+// Blok finally selalu dieksekusi.
+let cleaned = false;                                                // Status cleanup.
+try { JSON.parse('{bad json}'); }                                   // Ini melempar error.
+catch(e) { /* abaikan */ }                                          // Tangkap.
+finally { cleaned = true; }                                         // Set selesai.
+document.getElementById('out').textContent = 'cleanup=' + cleaned;  // Tampilkan.
+
+</script>
+</body>
+</html>

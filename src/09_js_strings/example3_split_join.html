@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – split & join</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – split & join</h1><p id="out"></p>
+<script>
+// split memecah string menjadi array; join gabungkan kembali.
+const s = 'Ana,Budi,Citra';                                          // Daftar nama dipisah koma.
+const arr = s.split(',');                                            // Jadikan array ["Ana","Budi","Citra"].
+const back = arr.join(' | ');                                        // Gabungkan lagi dengan pemisah berbeda.
+document.getElementById('out').textContent = back;                   // Tampilkan.
+
+</script>
+</body>
+</html>

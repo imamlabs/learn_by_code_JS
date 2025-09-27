@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dates – locale</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Dates – locale</h1><p id="out"></p>
+<script>
+// toLocaleString memformat sesuai lokal.
+const now = new Date();                                              // Sekarang.
+const id = now.toLocaleString('id-ID');                              // Format Indonesia.
+const us = now.toLocaleString('en-US');                              // Format US.
+document.getElementById('out').textContent = id + ' | ' + us;        // Tampilkan.
+
+</script>
+</body>
+</html>

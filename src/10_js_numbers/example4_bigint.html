@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers – BigInt</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Numbers – BigInt</h1><p id="out"></p>
+<script>
+// BigInt untuk angka sangat besar yang melebihi Number.MAX_SAFE_INTEGER.
+const big = 9007199254740991n + 10n;                                 // Operasi dengan sufiks n.
+document.getElementById('out').textContent = String(big);            // Tampilkan sebagai string.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Objects – Object methods</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Objects – Object.keys/values/entries</h1><pre id="out"></pre>
+<script>
+// Utility dari Object untuk menelusuri properti.
+const obj = { a:1, b:2 };                                            // Objek contoh.
+const keys = Object.keys(obj);                                       // Daftar key.
+const values = Object.values(obj);                                   // Daftar nilai.
+const entries = Object.entries(obj);                                 // Pasangan [key,value].
+document.getElementById('out').textContent = JSON.stringify({keys,values,entries}, null, 2); // Tampilkan.
+
+</script>
+</body>
+</html>

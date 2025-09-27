@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – basic methods</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – basic methods</h1><p id="out"></p>
+<script>
+// Method string umum: length, indexOf, includes, slice.
+const s = 'Belajar JavaScript';                                      // String contoh.
+const len = s.length;                                                // Panjang string.
+const pos = s.indexOf('Java');                                       // Posisi pertama 'Java' atau -1.
+const has = s.includes('Script');                                    // Apakah mengandung 'Script'.
+const part = s.slice(0, 7);                                          // Potong dari index 0 sampai sebelum 7.
+document.getElementById('out').textContent = `len=${len} pos=${pos} has=${has} part=${part}`; // Tampilkan.
+
+</script>
+</body>
+</html>

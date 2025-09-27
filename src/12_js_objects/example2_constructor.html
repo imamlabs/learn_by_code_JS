@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Objects – constructor</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Objects – constructor</h1><p id="out"></p>
+<script>
+// Membuat objek dengan function constructor.
+function Person(name){ this.name = name; }                           // Konstruktor.
+Person.prototype.greet = function(){ return 'Halo ' + this.name; };  // Method di prototype.
+document.getElementById('out').textContent = new Person('Budi').greet(); // Tampilkan.
+
+</script>
+</body>
+</html>

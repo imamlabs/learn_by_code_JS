@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syntax – Reserved Words</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Reserved Words</h1>
+<pre id="out"></pre>
+<script>
+// Beberapa kata dicadangkan (let, class, return, dll) dan tidak boleh dipakai sebagai nama variabel.
+let log = [];                                                         // Array untuk menampung pesan.
+try {                                                                 // Coba buat variabel bernama 'class' (tidak boleh).
+  eval('var class = 1');                                              // Pakai eval agar tidak mematahkan parse file.
+} catch (e) {                                                         // Tangkap error agar halaman tetap jalan.
+  log.push('Tidak boleh pakai reserved word sebagai nama: ' + e.message); // Simpan pesan.
+}                                                                     // Tutup catch.
+document.getElementById('out').textContent = log.join('\n');         // Tampilkan pesan.
+
+</script>
+</body>
+</html>

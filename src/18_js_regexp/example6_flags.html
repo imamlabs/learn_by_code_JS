@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegExp – flags</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>RegExp – flags</h1><p id="out"></p>
+<script>
+// Flag i (ignore case) dan g (global).
+const r1 = /a/;                                                     // Tanpa flag.
+const r2 = /a/gi;                                                   // Global + ignore case.
+const s = 'AaA';                                                    // Teks.
+const m1 = s.match(r1) || [];                                       // Hanya satu kecocokan.
+const m2 = s.match(r2) || [];                                       // Semua kecocokan.
+document.getElementById('out').textContent = m1.length + ' | ' + m2.length; // 1 | 3
+
+</script>
+</body>
+</html>

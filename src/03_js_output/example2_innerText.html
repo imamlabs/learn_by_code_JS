@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Output – innerText</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Output: innerText</h1>
+<p id="demo"></p>
+<script>
+// innerText menulis hanya teks (HTML akan diperlakukan sebagai teks).
+document.getElementById('demo').innerText = '<b>Hello World</b>';       // Tag HTML tidak dirender, tampil apa adanya.
+
+</script>
+</body>
+</html>

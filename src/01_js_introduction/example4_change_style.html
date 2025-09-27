@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro – Change Style</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<p id="demo">Teks ini akan dibesarkan ketika tombol diklik.</p>
+<button id="grow">Grow Text</button>
+<script>
+// Mengubah style elemen juga termasuk mengubah properti pada objek DOM.
+document.getElementById('grow').addEventListener('click', function(){     // Pasang event klik.
+  document.getElementById('demo').style.fontSize = '35px';                // Ubah ukuran huruf menjadi 35px.
+});                                                                        // Tutup handler.
+
+</script>
+</body>
+</html>

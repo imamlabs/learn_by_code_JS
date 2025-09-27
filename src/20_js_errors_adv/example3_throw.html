@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Errors – throw</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Errors – throw</h1><p id="out"></p>
+<script>
+// Melempar error manual untuk validasi.
+function mustBePositive(n){ if(n <= 0){ throw new Error('harus > 0'); } return n; } // Validasi.
+try { document.getElementById('out').textContent = mustBePositive(-1); }            // Coba.
+catch(e){ document.getElementById('out').textContent = e.message; }                 // Tampilkan pesan.
+
+</script>
+</body>
+</html>

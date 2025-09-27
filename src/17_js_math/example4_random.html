@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Math – random dice</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Math – random dice</h1><p id="out"></p>
+<script>
+// Angka acak 1..6 seperti dadu.
+const dice = Math.floor(Math.random() * 6) + 1;                     // 1 sampai 6.
+document.getElementById('out').textContent = String(dice);          // Tampilkan.
+
+</script>
+</body>
+</html>

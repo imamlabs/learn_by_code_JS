@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – trim</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – trim</h1><pre id="out"></pre>
+<script>
+// trim menghapus spasi di awal/akhir string.
+const s = '  halo  ';                                                // Ada spasi di kiri dan kanan.
+const t1 = s.trimStart();                                            // Hapus spasi di awal.
+const t2 = s.trimEnd();                                              // Hapus spasi di akhir.
+const t3 = s.trim();                                                 // Hapus spasi di kedua sisi.
+document.getElementById('out').textContent = JSON.stringify({t1,t2,t3}); // Tampilkan sebagai JSON.
+
+</script>
+</body>
+</html>

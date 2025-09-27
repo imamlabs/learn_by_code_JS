@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arrays – sort/splice/slice</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Arrays – sort/splice/slice</h1><pre id="out"></pre>
+<script>
+// Mengurutkan dan memotong array.
+const arr = [3,1,2];                                                // Data.
+arr.sort((a,b) => a - b);                                            // Urut menaik.
+const removed = arr.splice(1,1);                                     // Hapus 1 item dari index 1.
+const copy = arr.slice(0);                                           // Salin seluruh array.
+document.getElementById('out').textContent = JSON.stringify({arr,removed,copy});
+
+</script>
+</body>
+</html>

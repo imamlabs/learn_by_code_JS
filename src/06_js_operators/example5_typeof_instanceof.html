@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operators – typeof & instanceof</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>typeof & instanceof</h1>
+<p id="out"></p>
+<script>
+// typeof untuk tipe primitif; instanceof untuk cek prototipe object.
+let s = 'teks';                                                      // String.
+let d = new Date();                                                  // Objek Date.
+let text = typeof s + ' | ' + (d instanceof Date);                   // "string | true"
+document.getElementById('out').textContent = text;                   // Tampilkan.
+
+</script>
+</body>
+</html>

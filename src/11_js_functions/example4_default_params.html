@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions – default params</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Functions – default params</h1><p id="out"></p>
+<script>
+// Parameter default dipakai saat argumen tidak diberikan.
+function greet(name = 'Anonim') {                                    // Default 'Anonim'.
+  return 'Halo ' + name;                                             // Kembalikan sapaan.
+}
+document.getElementById('out').textContent = greet();                // Tampilkan 'Halo Anonim'.
+
+</script>
+</body>
+</html>

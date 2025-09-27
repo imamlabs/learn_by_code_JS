@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variables – Hoisting</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Hoisting</h1>
+<pre id="out"></pre>
+<script>
+// 'var' dihoist (dinaikkan) sebagai undefined; 'let' tidak bisa diakses sebelum deklarasi.
+let lines = [];                                                       // Array penampung.
+lines.push('typeof v sebelum deklarasi: ' + typeof v);               // Akses v (var) sebelum deklarasi -> 'undefined' (tanpa error).
+var v = 10;                                                           // Deklarasi v.
+lines.push('nilai v sesudah deklarasi: ' + v);                       // Tampilkan nilai v.
+try {                                                                 // Coba akses 'l' (let) sebelum deklarasi.
+  eval('out = l');                                                    // Gunakan eval untuk menghindari ReferenceError saat parse.
+} catch (e) {                                                         // Tangkap error.
+  lines.push('let tidak bisa diakses sebelum deklarasi (TDZ)');      // Catatan.
+}
+let l = 20;                                                           // Deklarasi l.
+document.getElementById('out').textContent = lines.join('\n');      // Tampilkan.
+
+</script>
+</body>
+</html>

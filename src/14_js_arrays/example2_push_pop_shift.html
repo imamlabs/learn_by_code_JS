@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arrays – push/pop/shift/unshift</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Arrays – push/pop/shift/unshift</h1><pre id="out"></pre>
+<script>
+// Operasi umum menambah/menghapus di awal/akhir.
+const arr = [1,2,3];                                                // Array awal.
+arr.push(4);                                                         // Tambah di akhir.
+arr.pop();                                                           // Hapus terakhir (4).
+arr.shift();                                                         // Hapus pertama (1).
+arr.unshift(0);                                                      // Tambah di awal (0).
+document.getElementById('out').textContent = JSON.stringify(arr);   // Tampilkan.
+
+</script>
+</body>
+</html>

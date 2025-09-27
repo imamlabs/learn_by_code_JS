@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syntax – White Space & Line Break</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>White Space & Line Break</h1>
+<p id="out"></p>
+<script>
+// Spasi dan baris baru membantu keterbacaan; interpreter akan mengabaikannya.
+let a = 10;                                                           // Nilai 10.
+let b = 20;                                                           // Nilai 20.
+let total = a                                                         // Baris ini sengaja dipisah.
+           + b;                                                       // Operator + tetap bekerja.
+document.getElementById('out').textContent = total;                   // Tampilkan 30.
+
+</script>
+</body>
+</html>

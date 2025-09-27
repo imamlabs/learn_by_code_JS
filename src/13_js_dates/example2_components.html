@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dates – components</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Dates – components</h1><p id="out"></p>
+<script>
+// Mendapatkan komponen dari Date.
+const d = new Date(2024, 0, 15, 8, 30);                              // 15 Jan 2024 08:30.
+const text = [d.getFullYear(), d.getMonth()+1, d.getDate()].join('-'); // YYYY-MM-DD.
+document.getElementById('out').textContent = text;                   // Tampilkan.
+
+</script>
+</body>
+</html>

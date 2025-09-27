@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – replace</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – replace</h1><p id="out"></p>
+<script>
+// replace mengganti kemunculan pertama; replaceAll mengganti semua.
+const s = 'a,a,a';                                                   // String dengan tiga 'a' dipisah koma.
+const once = s.replace('a', 'x');                                    // Hanya yang pertama berubah.
+const all  = s.replaceAll('a', 'x');                                 // Semua berubah jika memakai replaceAll.
+document.getElementById('out').textContent = once + ' | ' + all;     // Tampilkan hasil.
+
+</script>
+</body>
+</html>

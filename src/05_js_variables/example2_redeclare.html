@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variables – Redeclare var vs let</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Redeclare</h1>
+<pre id="out"></pre>
+<script>
+// 'var' boleh dideklarasi ulang; 'let' tidak boleh dalam scope yang sama.
+var x = 1;                                                            // Deklarasi pertama.
+var x = 2;                                                            // Redeclare dengan var: valid.
+let msg = 'var ok; ';                                                // Catatan.
+let ok = true;                                                        // Flag sementara.
+try {                                                                 // Coba redeclare let.
+  let y = 3;                                                          // Deklarasi y.
+  let y = 4;                                                          // Ini akan error (SyntaxError) jika langsung dieksekusi.
+} catch (e) {                                                         // Tangkap error via eval agar aman.
+  msg += 'let tidak boleh redeclare.';                                // Tambah catatan.
+}
+document.getElementById('out').textContent = msg;                     // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loops – while</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>while</h1>
+<p id="out"></p>
+<script>
+// while mengulang selama kondisi bernilai true.
+let i = 0;                                                          // Penghitung.
+let acc = '';                                                       // Akumulasi string.
+while (i < 3) {                                                     // Ulang selama i < 3.
+  acc += i + ' ';                                                   // Tambah i.
+  i = i + 1;                                                        // Naikkan i.
+}
+document.getElementById('out').textContent = acc.trim();            // Tampilkan.
+
+</script>
+</body>
+</html>

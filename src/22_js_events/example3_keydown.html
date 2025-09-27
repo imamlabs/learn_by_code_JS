@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events – keydown</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Events – keydown</h1><input id="box" placeholder="Tekan tombol"><p id="out"></p>
+<script>
+// Menangani tombol keyboard yang ditekan.
+document.getElementById('box').addEventListener('keydown', function(e){ // Saat tombol ditekan...
+  document.getElementById('out').textContent = 'Key: ' + e.key;         // Tampilkan nama tombol.
+});                                                                      // Tutup handler.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Syntax – Code Blocks</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Code Blocks</h1>
+<p id="out"></p>
+<script>
+// Blok kode diapit tanda kurung kurawal { } untuk mengelompokkan beberapa statement.
+let msg = '';                                                         // Penampung teks.
+{                                                                      // Awal blok kode.
+  let x = 1;                                                           // Variabel lokal dalam blok.
+  let y = 2;                                                           // Variabel lokal lain.
+  msg = 'x+y=' + (x + y);                                              // Hitung dan simpan.
+}                                                                      // Akhir blok.
+document.getElementById('out').textContent = msg;                      // Tampilkan.
+
+</script>
+</body>
+</html>

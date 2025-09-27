@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>References – typeof & instanceof</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>References – typeof & instanceof</h1><p id="out"></p>
+<script>
+// Ringkasan cepat operator pengecekan tipe.
+const text = typeof 'hi';                                           // 'string'.
+const dateOk = (new Date()) instanceof Date;                        // true.
+document.getElementById('out').textContent = text + ' | ' + dateOk; // Tampilkan.
+
+</script>
+</body>
+</html>

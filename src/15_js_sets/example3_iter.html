@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sets – iterate</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Sets – iterate</h1><p id="out"></p>
+<script>
+// Iterasi Set dengan for...of.
+const s = new Set(['x','y']);                                       // Data.
+let text = '';                                                       // Hasil.
+for (const v of s) { text += v + ' '; }                               // Loop.
+document.getElementById('out').textContent = text.trim();            // Tampilkan.
+
+</script>
+</body>
+</html>

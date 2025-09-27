@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operators – Logical</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Logical</h1>
+<p id="out"></p>
+<script>
+// Operator logika: &&, ||, !
+let loggedIn = true;                                                 // Kondisi pertama.
+let isAdmin  = false;                                                // Kondisi kedua.
+let canDelete = loggedIn && isAdmin;                                 // Hanya true jika keduanya true.
+document.getElementById('out').textContent = 'canDelete=' + canDelete; // Tampilkan false.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events – change class</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Events – change class</h1><button id="tgl">Toggle</button><div id="box" style="width:80px;height:40px;background:#ddd"></div>
+<script>
+// Toggle kelas CSS saat tombol diklik.
+document.getElementById('tgl').addEventListener('click', function(){ // Saat klik...
+  const box = document.getElementById('box');                        // Ambil elemen kotak.
+  const on = box.classList.toggle('active');                         // Toggle class 'active'.
+  box.style.background = on ? '#3b82f6' : '#ddd';                    // Ubah warna manual agar demo berdiri sendiri.
+});                                                                  // Tutup handler.
+
+</script>
+</body>
+</html>

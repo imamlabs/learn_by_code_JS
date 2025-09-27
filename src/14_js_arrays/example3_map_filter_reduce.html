@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arrays – map/filter/reduce</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Arrays – map/filter/reduce</h1><p id="out"></p>
+<script>
+// Transformasi dan agregasi.
+const arr = [1,2,3,4];                                              // Data contoh.
+const doubled = arr.map(n => n * 2);                                 // Kali 2.
+const even = arr.filter(n => n % 2 === 0);                            // Ambil genap.
+const sum = arr.reduce((a,n) => a + n, 0);                            // Jumlahkan.
+document.getElementById('out').textContent = `${doubled} | ${even} | ${sum}`; // Tampilkan.
+
+</script>
+</body>
+</html>

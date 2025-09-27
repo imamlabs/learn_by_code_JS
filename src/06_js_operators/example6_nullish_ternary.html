@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operators – ?? and ? :</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>?? and ternary</h1>
+<p id="out"></p>
+<script>
+// ?? memberi default hanya jika null/undefined, sedangkan || juga menganggap '' atau 0 sebagai falsy.
+let input = '';                                                      // Input kosong string.
+let withOr = input || 'default-or';                                  // Jadi 'default-or' karena '' dianggap falsy.
+let withNullish = input ?? 'default-nullish';                        // Tetap '' karena bukan null/undefined.
+let age = 17;                                                        // Angka untuk ternary.
+let statusText = age >= 18 ? 'dewasa' : 'remaja';                    // Pilih salah satu.
+document.getElementById('out').textContent = `${withOr} | ${withNullish} | ${statusText}`; // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Events – input</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Events – input</h1><input id="name" placeholder="Ketik nama"><p id="out"></p>
+<script>
+// Event input berjalan setiap ada perubahan di field.
+document.getElementById('name').addEventListener('input', function(e){ // Saat berubah...
+  document.getElementById('out').textContent = 'Halo ' + e.target.value; // Tampilkan.
+});                                                                    // Tutup handler.
+
+</script>
+</body>
+</html>

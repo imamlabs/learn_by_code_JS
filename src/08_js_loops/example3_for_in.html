@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loops – for...in</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>for...in</h1>
+<pre id="out"></pre>
+<script>
+// Menelusuri property dalam sebuah object menggunakan for...in.
+const obj = { a: 1, b: 2 };                                         // Objek contoh.
+let lines = [];                                                      // Penampung baris.
+for (const key in obj) {                                             // Iterasi key.
+  lines.push(key + ':' + obj[key]);                                  // Simpan "key:value".
+}
+document.getElementById('out').textContent = lines.join('\n');      // Tampilkan setiap baris.
+
+</script>
+</body>
+</html>

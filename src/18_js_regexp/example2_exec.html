@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegExp – exec</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>RegExp – exec()</h1><pre id="out"></pre>
+<script>
+// exec() mengembalikan objek hasil dengan grup tangkapan.
+const re = /(\w+)@(\w+\.\w+)/;                                   // Pola email sederhana.
+const m = re.exec('mail ke imam@example.com');                       // Jalankan.
+document.getElementById('out').textContent = JSON.stringify(m, null, 2); // Lihat grup.
+
+</script>
+</body>
+</html>

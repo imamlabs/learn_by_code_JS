@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Objects – this & bind</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Objects – this & bind</h1><p id="out"></p>
+<script>
+// 'this' bergantung pada cara pemanggilan; bind mengunci nilai this.
+const box = { value: 10, inc: function(){ this.value = this.value + 1; return this.value; } };
+const inc = box.inc.bind(box);                                       // Kunci this menjadi box.
+document.getElementById('out').textContent = inc();                  // Tampilkan 11.
+
+</script>
+</body>
+</html>

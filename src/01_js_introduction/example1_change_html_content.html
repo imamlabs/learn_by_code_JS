@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro – Change HTML Content (double quotes)</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>My First JavaScript</h1>
+<p id="demo">Original text</p>
+<button id="btn">Change Text</button>
+<script>
+// Ambil tombol dengan id 'btn' dan pasang event handler klik.
+document.getElementById('btn').addEventListener('click', function () {   // Saat tombol diklik...
+  // Cari elemen paragraf dengan id 'demo' lalu ubah isi HTML-nya (innerHTML).
+  document.getElementById("demo").innerHTML = "Hello JavaScript";        // Ganti isi menjadi teks baru.
+});                                                                       // Tutup handler klik.
+
+</script>
+</body>
+</html>

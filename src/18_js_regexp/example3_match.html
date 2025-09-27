@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegExp – match</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>RegExp – match()</h1><p id="out"></p>
+<script>
+// match() dengan flag g untuk semua kecocokan.
+const text = 'a1 b2 c3';                                            // String dengan angka.
+const found = text.match(/\d/g) || [];                               // Ambil semua digit.
+document.getElementById('out').textContent = found.join(',');       // Tampilkan.
+
+</script>
+</body>
+</html>

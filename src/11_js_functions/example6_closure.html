@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions – closure</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Functions – closure</h1><p id="out"></p>
+<script>
+// Closure: fungsi mengingat variabel lingkup luarnya.
+function makeCounter() {                                             // Pembuat counter.
+  let n = 0;                                                         // Variabel private.
+  return function() { n = n + 1; return n; };                        // Fungsi yang mengakses n.
+}
+const next = makeCounter();                                          // Buat counter.
+document.getElementById('out').textContent = next() + ', ' + next();// Tampilkan 1, 2.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loops – for...of</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>for...of</h1>
+<p id="out"></p>
+<script>
+// Menelusuri elemen array dengan for...of.
+const arr = ['a', 'b', 'c'];                                        // Array contoh.
+let text = '';                                                       // Penampung.
+for (const item of arr) { text += item + ' '; }                      // Loop setiap elemen.
+document.getElementById('out').textContent = text.trim();            // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arrays – flat/flatMap</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Arrays – flat/flatMap</h1><p id="out"></p>
+<script>
+// Mengurangi kedalaman array bersarang dan transformasi gabungan.
+const nested = [1,[2,[3]]];                                         // Array bersarang.
+const flat1 = nested.flat(2);                                        // Menjadi [1,2,3].
+const words = ['a','bb'];                                            // Array kata.
+const sizes = words.flatMap(w => [w, w.length]);                      // ['a',1,'bb',2]
+document.getElementById('out').textContent = `${flat1} | ${sizes}`;  // Tampilkan.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operators – Comparison</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Comparison</h1>
+<p id="out"></p>
+<script>
+// Bandingkan nilai dan tipe: == vs ===.
+let a = 5;                                                           // Number 5.
+let b = '5';                                                         // String '5'.
+let loose = (a == b);                                                // true
+let strict = (a === b);                                              // false
+document.getElementById('out').textContent = `== ${loose}, === ${strict}`; // Tampilkan.
+
+</script>
+</body>
+</html>

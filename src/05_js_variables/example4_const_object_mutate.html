@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variables – const object mutate</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>const object mutate</h1>
+<pre id="out"></pre>
+<script>
+// 'const' mencegah penggantian referensi, namun isi objectnya masih bisa diubah.
+const user = { name: 'Ana', age: 22 };                                // Objek konstanta.
+user.age = 23;                                                         // Mengubah isi diperbolehkan.
+document.getElementById('out').textContent = JSON.stringify(user);    // Tampilkan objek.
+
+</script>
+</body>
+</html>

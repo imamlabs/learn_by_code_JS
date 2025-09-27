@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>If – switch</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>switch</h1>
+<p id="out"></p>
+<script>
+// switch cocok untuk banyak pilihan setara.
+let day = 2;                                                         // 0=Sun..6=Sat.
+let name = '';                                                       // Nama hari.
+switch (day) {                                                       // Pilih kasus.
+  case 1: name = 'Mon'; break;                                       // Senin.
+  case 2: name = 'Tue'; break;                                       // Selasa.
+  default: name = 'Other';                                           // Selain itu.
+}
+document.getElementById('out').textContent = name;                   // Tampilkan.
+
+</script>
+</body>
+</html>

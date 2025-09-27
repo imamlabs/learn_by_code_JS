@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variables – var / let / const</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>var / let / const</h1>
+<p id="out"></p>
+<script>
+// 'var' bersifat function-scope; 'let' block-scope; 'const' tidak bisa di-assign ulang.
+var a = 1;                                                            // Cara lama.
+let b = 2;                                                            // Modern, dianjurkan.
+const c = 3;                                                          // Konstanta.
+b = b + 1;                                                            // Mengubah let diperbolehkan.
+document.getElementById('out').textContent = `a=${a}, b=${b}, c=${c}`;// Tampilkan.
+
+</script>
+</body>
+</html>

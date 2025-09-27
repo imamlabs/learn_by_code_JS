@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Functions – expression</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Functions – expression</h1><p id="out"></p>
+<script>
+// Fungsi sebagai ekspresi disimpan dalam variabel.
+const mul = function(a, b) {                                         // Simpan fungsi anonim ke variabel.
+  return a * b;                                                      // Kembalikan hasil.
+};
+document.getElementById('out').textContent = mul(2,4);               // Tampilkan 8.
+
+</script>
+</body>
+</html>

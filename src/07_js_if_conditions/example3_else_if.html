@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>If – else if ladder</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>else if</h1>
+<p id="out"></p>
+<script>
+// Beberapa kondisi berurutan dengan else if.
+let score = 83;                                                      // Skor tes.
+let grade = '';                                                      // Grade.
+if (score >= 90) { grade = 'A'; }                                    // A
+else if (score >= 80) { grade = 'B'; }                               // B
+else if (score >= 70) { grade = 'C'; }                               // C
+else { grade = 'D'; }                                                // Lainnya.
+document.getElementById('out').textContent = grade;                  // Tampilkan.
+
+</script>
+</body>
+</html>

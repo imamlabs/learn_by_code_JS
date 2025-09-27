@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RegExp – groups</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>RegExp – groups</h1><pre id="out"></pre>
+<script>
+// Grup bernama memudahkan mengakses bagian tertentu.
+const re = /(?<user>\w+)@(?<host>\w+\.\w+)/;                     // Dua grup bernama.
+const m = 'imam@example.com'.match(re);                              // Jalankan pencocokan.
+document.getElementById('out').textContent = JSON.stringify(m.groups, null, 2); // Tampilkan groups.
+
+</script>
+</body>
+</html>

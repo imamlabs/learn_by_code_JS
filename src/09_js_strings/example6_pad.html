@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strings – pad</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Strings – pad</h1><p id="out"></p>
+<script>
+// padStart dan padEnd menambahkan karakter agar panjang tertentu.
+const num = '7';                                                     // String '7'.
+const p1 = num.padStart(3, '0');                                     // Jadi '007'.
+const p2 = num.padEnd(3, '_');                                       // Jadi '7__'.
+document.getElementById('out').textContent = p1 + ' | ' + p2;        // Tampilkan.
+
+</script>
+</body>
+</html>

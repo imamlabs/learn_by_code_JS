@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intro – Change HTML Content (single quotes)</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>My First JavaScript</h1>
+<p id="demo">Original text</p>
+<button id="btn">Change Text</button>
+<script>
+// Perbedaannya hanya pada penggunaan tanda kutip tunggal untuk string.
+document.getElementById('btn').addEventListener('click', function () {    // Tambahkan handler klik.
+  document.getElementById('demo').innerHTML = 'Hello JavaScript';         // Ubah isi HTML dengan kutip tunggal.
+});                                                                        // Tutup handler.
+
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maps – has/delete/size</title>
+<style>body{font-family:system-ui,Arial,sans-serif;padding:16px;line-height:1.6}button{padding:6px 10px}</style>
+</head>
+<body>
+<h1>Maps – has/delete/size</h1><p id="out"></p>
+<script>
+// Operasi umum pada Map.
+const m = new Map([['x',1],['y',2]]);                                // Data awal.
+const hasX = m.has('x');                                             // Cek key x.
+m.delete('y');                                                       // Hapus y.
+const size = m.size;                                                 // Banyak pasangan.
+document.getElementById('out').textContent = hasX + ' | ' + size;    // Tampilkan.
+
+</script>
+</body>
+</html>
